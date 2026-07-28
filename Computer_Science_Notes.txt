@@ -1,0 +1,22 @@
+Subject: Artificial Intelligence and Machine Learning Fundamentals
+
+1. Artificial Intelligence (AI):
+Artificial Intelligence refers to the simulation of human intelligence in machines that are programmed to think and learn like humans. AI can be categorized into Narrow AI (designed for specific tasks) and General AI (hypothetical AI with human-like general intelligence).
+
+2. Machine Learning (ML):
+Machine Learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed. ML algorithms use statistical techniques to identify patterns in data.
+- Supervised Learning: The model is trained on labeled data (e.g., Classification, Regression).
+- Unsupervised Learning: The model finds hidden patterns or intrinsic structures in input data without labeled responses (e.g., Clustering, Dimensionality Reduction).
+- Reinforcement Learning: The model learns by trial and error using rewards and punishments.
+
+3. Deep Learning & Neural Networks:
+Deep Learning is a specialized subfield of Machine Learning based on Artificial Neural Networks (ANNs). Key architectures include:
+- Convolutional Neural Networks (CNNs): Used mainly for visual imagery and image processing.
+- Recurrent Neural Networks (RNNs): Used for sequential data like time-series and natural language processing.
+- Transformers: Advanced models capable of handling long-range dependencies efficiently (e.g., GPT models).
+
+4. Key Evaluation Metrics:
+- Accuracy: Ratio of correct predictions to total predictions.
+- Precision: Proportion of positive identifications that were actually correct.
+- Recall: Proportion of actual positives that were identified correctly.
+- F1-Score: Harmonic mean of precision and recall.
